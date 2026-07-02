@@ -1,0 +1,24 @@
+rest:
+  ssl: false
+  host: localhost
+  port: 8080
+  nameSpace: /server
+
+
+# Fallback or default Language in which the UI will be rendered if the user's browser language is not an active language
+# NOTE: in DSpace 7.x-9.1 this was called "defaultLanguage". It was renamed to "fallbackLanguage" in 9.2+
+fallbackLanguage: es
+ 
+# Languages. DSpace Angular holds a message catalog for each of the following languages.
+# When set to active, users will be able to switch to the use of this language in the user interface.
+# All out of the box language packs may be found in the ./src/assets/i18n/ directory
+languages:
+  - code: es
+    label: Español
+    active: true
+  - code: pt
+    label: Português
+    active: true
+  - code: en
+    label: English
+    active: true

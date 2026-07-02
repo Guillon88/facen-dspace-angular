@@ -3,3 +3,8 @@ rest:
   host: sandbox.dspace.org
   port: 443
   nameSpace: /server
+
+
+homePage:
+  # Whether to show the top footer section or not
+  showTopFooter: true
